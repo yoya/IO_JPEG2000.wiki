@@ -47,6 +47,7 @@ Composer を使わない場合は、IO_JPEG2000 と IO_Bit のディレクトリ
 | [利用方](https://github.com/yoya/IO_JPEG2000/wiki/Usage) | ボックス・コードストリームを読む・編集して書き出す・JP2 に包むコード例 |
 | [サンプル一覧](https://github.com/yoya/IO_JPEG2000/wiki/Samples) | `sample/` のスクリプト (jp2dump, jp2info, jp2colr, jp2extract, jp2wrap, jp2comment, jp2rebuild) の使い方 |
 | [機能](https://github.com/yoya/IO_JPEG2000/wiki/API) | クラスごとのプロパティとメソッドの一覧 |
+| [JPEG 2000 形式](https://github.com/yoya/IO_JPEG2000/wiki/Format) | JPEG 2000 の構造の解説 (入門から実務まで、図付き) |
 
 # テスト
 

@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 372" width="780" height="372" font-family="sans-serif" font-size="12">
+  <rect width="780" height="372" fill="#fff"/>
+  <text x="20" y="26" font-size="15" font-weight="bold" fill="#222">ボックスのバイト配置と ihdr・colr の中身</text>
+  <text x="20" y="46" fill="#666" font-size="11">数字はボックスの先頭からの位置。整数はビッグエンディアン</text>
+  <g stroke="#333">
+    <rect x="20" y="58" width="120" height="40" fill="#fff6cc"/>
+    <rect x="140" y="58" width="120" height="40" fill="#cfe3ff"/>
+    <rect x="260" y="58" width="240" height="40" fill="#f4f4f4" stroke-dasharray="4 3"/>
+    <rect x="500" y="58" width="260" height="40" fill="#d6f0d0"/>
+  </g>
+  <g text-anchor="middle" fill="#222">
+    <text x="80" y="75">LBox (長さ)</text><text x="80" y="91">4</text>
+    <text x="200" y="75">TBox (種類)</text><text x="200" y="91">4</text>
+    <text x="380" y="75">XLBox (LBox が 1 のときだけ)</text><text x="380" y="91">8</text>
+    <text x="630" y="75">中身 (DBox)</text><text x="630" y="91">長さ − 8 (XLBox があれば − 16)</text>
+  </g>
+  <g fill="#666" font-size="11" text-anchor="middle">
+    <text x="20" y="112">0</text><text x="140" y="112">4</text><text x="260" y="112">8</text><text x="500" y="112">8 / 16</text>
+  </g>
+  <text x="20" y="134" fill="#333">LBox は長さ・種類を含むボックス全体の大きさ。0 ならファイルの終わりまで、1 なら本当の長さは XLBox (8 バイト)</text>
+  <!-- ihdr -->
+  <text x="20" y="170" font-weight="bold" fill="#222">ihdr (位置 40、22 バイト)</text>
+  <g stroke="#333">
+    <rect x="20" y="180" width="80" height="40" fill="#fff6cc"/>
+    <rect x="100" y="180" width="80" height="40" fill="#cfe3ff"/>
+    <rect x="180" y="180" width="110" height="40" fill="#e2f2ff"/>
+    <rect x="290" y="180" width="110" height="40" fill="#e2f2ff"/>
+    <rect x="400" y="180" width="60" height="40" fill="#e2f2ff"/>
+    <rect x="460" y="180" width="60" height="40" fill="#eadcff"/>
+    <rect x="520" y="180" width="60" height="40" fill="#e8e8e8"/>
+    <rect x="580" y="180" width="60" height="40" fill="#e8e8e8"/>
+    <rect x="640" y="180" width="60" height="40" fill="#e8e8e8"/>
+  </g>
+  <g text-anchor="middle" fill="#222">
+    <text x="60" y="197">長さ</text><text x="60" y="213" font-family="monospace" font-size="10">00 00 00 16</text>
+    <text x="140" y="197">種類</text><text x="140" y="213" font-family="monospace">ihdr</text>
+    <text x="235" y="197">HEIGHT</text><text x="235" y="213" font-family="monospace">00 00 00 30</text>
+    <text x="345" y="197">WIDTH</text><text x="345" y="213" font-family="monospace">00 00 00 40</text>
+    <text x="430" y="197">NC</text><text x="430" y="213" font-family="monospace">00 03</text>
+    <text x="490" y="197">BPC</text><text x="490" y="213" font-family="monospace">0f</text>
+    <text x="550" y="197">C</text><text x="550" y="213" font-family="monospace">07</text>
+    <text x="610" y="197">UnkC</text><text x="610" y="213" font-family="monospace">00</text>
+    <text x="670" y="197">IPR</text><text x="670" y="213" font-family="monospace">00</text>
+  </g>
+  <g fill="#666" font-size="11" text-anchor="middle">
+    <text x="20" y="234">0</text><text x="100" y="234">4</text><text x="180" y="234">8</text><text x="290" y="234">12</text><text x="400" y="234">16</text>
+    <text x="460" y="234">18</text><text x="520" y="234">19</text><text x="580" y="234">20</text><text x="640" y="234">21</text><text x="700" y="234">22</text>
+  </g>
+  <text x="20" y="252" fill="#333">高さ 48、幅 64、3 成分。BPC 0x0f: 下位 7 ビット + 1 = 16 ビット、最上位ビット 0 = 符号なし</text>
+  <text x="20" y="270" fill="#333">(BPC が 0xFF なら成分ごとに違い、bpcc ボックスに書く)。C の 7 は圧縮方式 (JPEG 2000)</text>
+  <!-- colr -->
+  <text x="20" y="302" font-weight="bold" fill="#222">colr (位置 62、15 バイト)</text>
+  <g stroke="#333">
+    <rect x="20" y="312" width="80" height="40" fill="#fff6cc"/>
+    <rect x="100" y="312" width="80" height="40" fill="#cfe3ff"/>
+    <rect x="180" y="312" width="60" height="40" fill="#e2f2ff"/>
+    <rect x="240" y="312" width="60" height="40" fill="#e8e8e8"/>
+    <rect x="300" y="312" width="60" height="40" fill="#e8e8e8"/>
+    <rect x="360" y="312" width="110" height="40" fill="#ffe2b8"/>
+  </g>
+  <g text-anchor="middle" fill="#222">
+    <text x="60" y="329">長さ</text><text x="60" y="345" font-family="monospace" font-size="10">00 00 00 0f</text>
+    <text x="140" y="329">種類</text><text x="140" y="345" font-family="monospace">colr</text>
+    <text x="210" y="329">METH</text><text x="210" y="345" font-family="monospace">01</text>
+    <text x="270" y="329">PREC</text><text x="270" y="345" font-family="monospace">00</text>
+    <text x="330" y="329">APPROX</text><text x="330" y="345" font-family="monospace">00</text>
+    <text x="415" y="329">EnumCS</text><text x="415" y="345" font-family="monospace">00 00 00 10</text>
+  </g>
+  <g font-size="12" fill="#333">
+    <text x="490" y="329">METH 1: 列挙型。16 = sRGB</text>
+    <text x="490" y="347">METH 2: EnumCS の代わりに ICC</text>
+  </g>
+</svg>
