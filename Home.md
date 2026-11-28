@@ -49,6 +49,16 @@ Composer を使わない場合は、IO_JPEG2000 と IO_Bit のディレクトリ
 | [機能](https://github.com/yoya/IO_JPEG2000/wiki/API) | クラスごとのプロパティとメソッドの一覧 |
 | [JPEG 2000 形式](https://github.com/yoya/IO_JPEG2000/wiki/Format) | JPEG 2000 の構造の解説 (入門から実務まで、図付き) |
 
+# 関連ライブラリ
+
+| ライブラリ | 関係 |
+|---|---|
+| [IO_Bit](https://github.com/yoya/IO_Bit/wiki) | バイト・ビット単位で読み書きする土台のライブラリ |
+| [IO_ISOBMFF](https://github.com/yoya/IO_ISOBMFF/wiki) | 同じ形の box (大きさ + 種類) でできている |
+| [IO_ICC](https://github.com/yoya/IO_ICC/wiki) | colr box に入る ICC プロファイル |
+
+ほかの画像の形式: [IO_PNG](https://github.com/yoya/IO_PNG/wiki), [IO_JPEG](https://github.com/yoya/IO_JPEG/wiki), [IO_JPEGXR](https://github.com/yoya/IO_JPEGXR/wiki), [IO_GIF](https://github.com/yoya/IO_GIF/wiki), [IO_TIFF](https://github.com/yoya/IO_TIFF/wiki), [IO_WebP](https://github.com/yoya/IO_WebP/wiki), [IO_HEIF](https://github.com/yoya/IO_HEIF/wiki), [IO_AVIF](https://github.com/yoya/IO_AVIF/wiki), [IO_Exif](https://github.com/yoya/IO_Exif/wiki)。IO_* の全体は [IO_Bit の Wiki](https://github.com/yoya/IO_Bit/wiki) の一覧にあります。
+
 # テスト
 
 ```
